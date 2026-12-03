@@ -15,6 +15,15 @@ Currently working at Visko Group Pvt. Ltd., contributing to frontend development
 ### 🚀 Galaga
 ![Galaga](https://raw.githubusercontent.com/Akashon/Akashon/output/galaga-contribution-graph.svg)
 
+
+🐍 Contribution Snake
+
+<p align="center">   <img src="https://raw.githubusercontent.com/Akashon/Akashon/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" /> </p>
+
+👾 Pac-Man Contribution Game
+
+<p align="center">   <img src="https://raw.githubusercontent.com/Akashon/Akashon/output/pacman-contribution-graph.svg" alt="Pac-Man contribution animation" /> </p>
+
 🚀 About Me
 
 🔭 Currently working at Visko Group Pvt. Ltd.
