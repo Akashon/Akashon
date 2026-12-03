@@ -6,23 +6,22 @@ I'm a software developer with around 4 years of experience building web and mobi
 
 Currently working at Visko Group Pvt. Ltd., contributing to frontend development, backend integration, API development, database management, and application development.
 
-### 👾 Pac-Man
-![Pac-Man](https://raw.githubusercontent.com/Akashon/Akashon/output/pacman-contribution-graph.svg)
+### 👾 Contribution Games
 
-### 🧱 Breakout
-![Breakout](https://raw.githubusercontent.com/Akashon/Akashon/output/breakout-contribution-graph.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akashon/Akashon/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man contribution graph" src="https://raw.githubusercontent.com/Akashon/Akashon/output/pacman-contribution-graph.svg">
+</picture>
 
-### 🚀 Galaga
-![Galaga](https://raw.githubusercontent.com/Akashon/Akashon/output/galaga-contribution-graph.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akashon/Akashon/output/breakout-contribution-graph-dark.svg">
+  <img alt="Breakout contribution graph" src="https://raw.githubusercontent.com/Akashon/Akashon/output/breakout-contribution-graph.svg">
+</picture>
 
-
-🐍 Contribution Snake
-
-<p align="center">   <img src="https://raw.githubusercontent.com/Akashon/Akashon/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake animation" /> </p>
-
-👾 Pac-Man Contribution Game
-
-<p align="center">   <img src="https://raw.githubusercontent.com/Akashon/Akashon/output/pacman-contribution-graph.svg" alt="Pac-Man contribution animation" /> </p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akashon/Akashon/output/galaga-contribution-graph-dark.svg">
+  <img alt="Galaga contribution graph" src="https://raw.githubusercontent.com/Akashon/Akashon/output/galaga-contribution-graph.svg">
+</picture>
 
 🚀 About Me
 
