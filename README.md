@@ -6,6 +6,15 @@ I'm a software developer with around 4 years of experience building web and mobi
 
 Currently working at Visko Group Pvt. Ltd., contributing to frontend development, backend integration, API development, database management, and application development.
 
+### 👾 Pac-Man
+![Pac-Man](https://raw.githubusercontent.com/Akashon/Akashon/output/pacman-contribution-graph.svg)
+
+### 🧱 Breakout
+![Breakout](https://raw.githubusercontent.com/Akashon/Akashon/output/breakout-contribution-graph.svg)
+
+### 🚀 Galaga
+![Galaga](https://raw.githubusercontent.com/Akashon/Akashon/output/galaga-contribution-graph.svg)
+
 🚀 About Me
 
 🔭 Currently working at Visko Group Pvt. Ltd.
